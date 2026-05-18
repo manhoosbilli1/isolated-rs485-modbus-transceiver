@@ -1,0 +1,9 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "imx6y_289pin-2")(type "KiCad")(uri "${KIPRJMOD}/lib/imx6y_289pin-2.kicad_sym")(options "")(descr ""))
+  (lib (name "New_Library")(type "KiCad")(uri "${KIPRJMOD}/lib/New_Library.kicad_sym")(options "")(descr ""))
+  (lib (name "SN74LVC1G3157")(type "KiCad")(uri "${KIPRJMOD}/lib/SN74LVC1G3157.kicad_sym")(options "")(descr ""))
+  (lib (name "TS334IPT")(type "KiCad")(uri "${KIPRJMOD}/lib/TS334IPT.kicad_sym")(options "")(descr ""))
+  (lib (name "CP2104-F03-GM")(type "KiCad")(uri "${KIPRJMOD}/lib/CP2104-F03-GM/CP2104-F03-GM.kicad_sym")(options "")(descr ""))
+  (lib (name "D1213A-042-7")(type "KiCad")(uri "${KIPRJMOD}/lib/D1213A-042-7.kicad_sym")(options "")(descr ""))
+)

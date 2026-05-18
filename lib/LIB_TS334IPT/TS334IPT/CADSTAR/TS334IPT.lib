@@ -1,0 +1,18 @@
+.TS334IPT :1 ;STMICROELECTRONICS - TS334IPT - TSSOP14/A/MICROPOW RAILTORAIL COMPRATOR
+SOP65P640X120-14N
+*STM IC
+*NGS
+*PLB 1="OUT2" 2="OUT1" 3="VCC+" 4="IN1-" 5="IN1+" 6="IN2-" 7="IN2+" 8="IN3-" 9="IN3+" 10="IN4-" 11="IN4+" 12="VCC-" 13="OUT4" 14="OUT3"
+*MXP 14
+*DFN TS334IPT
+~!Manufacturer_Name (STMicroelectronics)
+~!Manufacturer_Part_Number (TS334IPT)
+~!Mouser Part Number (511-TS334IPT)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/STMicroelectronics/TS334IPT?qs=EkbspN8Z2F0Yf87tgH8WTQ%3D%3D)
+~!Arrow Part Number (TS334IPT)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/ts334ipt/stmicroelectronics?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.st.com/resource/en/datasheet/ts334.pdf)
+~!Height (1.2mm)
+~!3D_Model (TS334IPT)
+TS334IPT
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 14.1!U 13.1!U 12.1!U 11.1!U 10.1!U 9.1!U 8.1!U 

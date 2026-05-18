@@ -1,0 +1,9 @@
+Manufacturer=STMicroelectronics
+PartNumber=TS334IPT
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=14
+Version=1.1
+Released=2022-02-08 10:47:48
+Downloaded=2025-10-29 14:24:59
+3D=Y
