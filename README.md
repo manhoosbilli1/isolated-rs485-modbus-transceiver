@@ -1,10 +1,10 @@
 # Luca_pdf_to_sch
 
-Isolated RS-485/Modbus transceiver board (SN65HVD11 + ISO7762/7763 digital isolators + Si8642)
+Isolated RS-485 / Modbus transceiver board with SN65HVD11 transceiver and ISO7762/7763/Si8642 digital isolators
 
 ## At a Glance
 
-- **Status**: Routed
+- **Status**: Partial / WIP
 - **Board size**: (no Edge.Cuts outline yet)
 - **Layers**: ?
 - **Components**: ?
@@ -16,9 +16,48 @@ Isolated RS-485/Modbus transceiver board (SN65HVD11 + ISO7762/7763 digital isola
   - U76: ISO7763FDWR
   - U85: Si8642BD-B-IS
 
-## Status: Schematic-only
+## Schematic
 
-PCB layout not yet started - this project has the schematic complete but no footprints have been placed on the board. See `reports/schematic.pdf` for the design.
+![Schematic](reports/schematic.png)
+
+Full PDF: [reports/schematic.pdf](reports/schematic.pdf)
+
+## Component Roles
+
+- **SN65HVD11QDR** x2 - 3.3 V RS-485 transceivers (one per bus / redundant pair); slew-rate-limited for low EMI
+- **ISO7762FDW** - 4-channel reinforced digital isolator (3 forward + 1 reverse)
+- **ISO7763FDW** - 4-channel reinforced digital isolator (all forward)
+- **Si8642BD-B-IS** - 4-channel digital isolator (Silicon Labs); used for redundant/cross-bridged signal paths
+- **NL17SZ125DFT2G** - single-gate tri-state buffer for bus-direction control
+- Two galvanic isolation domains (note the GND vs GND1 nets) - logic side (MCU) and bus side (RS-485 field wiring)
+
+> **Status**: schematic only, no PCB layout. Designed from a PDF reference. Useful as a building block for industrial-grade Modbus communication.
+
+## PCB Status: Schematic-only
+
+PCB layout not yet started - this project has the schematic complete but no footprints have been placed on the board.
+
+## Bill of Materials
+
+| Refs | Value | Footprint | Qty | MPN | LCSC |
+|------|-------|-----------|----:|-----|------|
+| C108,C111,C121,C126,C128,C133,C270,C271,C334 | 100n |  | 9 |  |  |
+| C123,C384,C385,C569 | 220n |  | 4 |  |  |
+| C386 | 200n |  | 1 |  |  |
+| J6 | Debug Connector |  | 1 |  |  |
+| R88,R89,R97,R101,R108,R115,R116,R130,R151,R157,R161,R162,R193,R196,R203,R204,R210,R211,R214,R215,R220,R222,R224,R225,R510,R516,R536,R537,R539,R541,R563,R564,R570,R571,R618,R622,R629,R630,R642,R643,R648,R653 | 100r |  | 42 |  |  |
+| R111,R131,R156,R186,R192,R198,R199,R269,R522,R800,R804,R807,R834-R836 | 10k |  | 15 |  |  |
+| R152,R170,R715 |  | 0201 | 3 |  |  |
+| R635,R637,R832,R833 | 1k |  | 4 |  |  |
+| R636,R646,R830,R831 | 240r |  | 4 |  |  |
+| U26 | ISO7763FDW | Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm | 1 |  |  |
+| U31 | NL17SZ125DFT2G |  | 1 |  |  |
+| U40 | ISO7762FDWR | Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm | 1 |  |  |
+| U42,U43,U88,U89,U101 | SN65HVD11QDR | Package_SO:SOIC-8_3.9x4.9mm_P1.27mm | 5 |  |  |
+| U76 | ISO7763FDWR | Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm | 1 |  |  |
+| U85 | Si8642BD-B-IS | Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm | 1 |  |  |
+
+_15 of 15 line items don't have an LCSC code in the schematic - search [LCSC](https://www.lcsc.com/) or [JLC parts search](https://jlcsearch.tscircuit.com/) by MPN or footprint when sourcing._
 
 ## Files
 
@@ -27,10 +66,6 @@ PCB layout not yet started - this project has the schematic complete but no foot
 - `Luca_pdf_to_sch.kicad_pcb` - PCB layout source
 - `reports/schematic.pdf` - full schematic (printable)
 - `reports/bom.csv` - bill of materials
-
-## Notes
-
-Schematic-only (2 variants)
 
 ---
 
